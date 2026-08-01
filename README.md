@@ -1,5 +1,7 @@
 # setup-telemetry-collection
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mishmash-io/setup-telemetry-collection/badge)](https://scorecard.dev/viewer/?uri=github.com/mishmash-io/setup-telemetry-collection)
+
 This action sets up [OpenTelemetry](https://opentelemetry.io/) in your CI/CD
 environment. Instrument your tests, run them and when your pipeline finishes -
 emitted `logs`, `metrics`, `traces` and `profiles` are available as
@@ -148,7 +150,7 @@ workflow configuration:
     # to setup java instrumentation:
     instrument-java: true
     # optionally set a version of the OpenTelemetry java agent:
-    java-agent-version: 2.24.0
+    java-agent-version: 2.29.0
     # (optional) if you have a tool cache enabled on your worker you can use it to cache the download
     cache-agents: true
     ...
@@ -185,7 +187,7 @@ steps you can get the `java-agent` output of this action. Do it like this:
     # to setup java instrumentation:
     instrument-java: true
     # optionally set a version of the OpenTelemetry java agent:
-    java-agent-version: 2.24.0
+    java-agent-version: 2.29.0
     ...
 
 - name: Run auto-instrumented java
