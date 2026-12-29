@@ -405,7 +405,7 @@ async function setupJava(shouldCache) {
     'open-telemetry',
     'opentelemetry-java-instrumentation',
     agentVersion,
-    '2.31.1'
+    '2.34.0'
   )
 
   let javaAgentPath = ''
